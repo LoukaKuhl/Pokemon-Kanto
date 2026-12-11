@@ -6,6 +6,7 @@ Projet scolaire de modélisation relationnelle inspiré de l’univers Pokémon.
 
 - `modele_looping_pokemon_kanto.loo` : modèle Looping d’origine.
 - `rapport_base_donnees_pokemon_kanto.docx` : rapport source d’origine, qui présente le MLD, le DDL, le DML et 30 requêtes.
+- `rapport_base_donnees_pokemon_kanto.pdf` : version PDF du rapport, également disponible au téléchargement depuis le portfolio.
 - `01_schema.sql` : définition SQLite des 16 tables du MLD.
 - `02_donnees_demo.sql` : insertions reprises du rapport.
 - `03_requetes.sql` : les 30 requêtes de démonstration.
